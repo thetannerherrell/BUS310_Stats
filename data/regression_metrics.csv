@@ -1,0 +1,2 @@
+train_n,test_n,train_r2,test_r2,test_rmse,test_mae,f_stat
+13087,3272,0.883,0.8805,8.91,5.71,7600.0
