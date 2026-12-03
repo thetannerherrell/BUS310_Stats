@@ -1,0 +1,3 @@
+is_airport,cancelled,completed,in_progress,total_requests,cancel_rate_pct,driver_cancel_pct,rider_cancel_pct,chi2_stat,chi2_dof,chi2_p_value
+Airport,955,5808,66,6829,13.98,29.11,70.89,6.4993,2,0.038788
+Non-Airport,2011,11019,141,13171,15.27,30.78,69.22,6.4993,2,0.038788
