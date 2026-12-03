@@ -1,6 +1,0 @@
-metric_col,metric,airport_n,airport_mean,airport_sd,airport_median,non_airport_n,non_airport_mean,non_airport_sd,non_airport_median,diff_air_minus_non,t_stat,p_value
-total_fare,Total Fare ($),5637,51.02,25.12,42.06,10722,27.9,23.42,21.16,23.12,57.25,0.0
-distance_km,Distance (km),5637,26.49,8.07,24.49,10722,13.52,10.27,10.47,12.96,88.66,0.0
-duration_mins,Duration (mins),5637,45.13,11.69,45.0,10722,24.07,19.96,18.0,21.06,85.01,0.0
-rev_per_km,Revenue / km ($/km),5637,1.97,0.86,1.62,10722,2.43,1.51,1.83,-0.46,-24.57,6.1989e-131
-rev_per_min,Revenue / min ($/min),5637,1.2,0.67,0.99,10722,1.37,0.78,1.12,-0.17,-14.85,1.8166e-49
